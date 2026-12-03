@@ -17,6 +17,8 @@
 
 /[Aa]ssets/[Pp]ackages/
 /[Aa]ssets/[Pp]ackages.meta
+/Packages/com.github-glitchenzo.nugetforunity/
+/Packages/com.github-glitchenzo.nugetforunity.meta
 
 # Memory Profiler generated files
 # MemoryCaptures can get excessive in size
