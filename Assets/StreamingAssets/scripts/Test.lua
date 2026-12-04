@@ -1,5 +1,5 @@
-local obj = World.Get("Square")
+local obj = World.Get("Button1")
 
-obj:On(LuaHook.Update, function()
-    log("Square called")
+obj:On(LuaHook.Call, function()
+    log("Button called")
 end)
